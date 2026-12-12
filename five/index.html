@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Lynn Mulwa</title>
+  <meta name="description" content="Portfolio of Lynn Mulwa, a UX Design student at Wilfrid Laurier University.">
+
+  <!-- Fonts from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Inria+Serif:wght@400;700&family=Italiana&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (from a CDN, nothing to install). Classes starting with "dark:" apply when the visitor's browser is in dark mode. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- My own styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Light mode: cream background. Dark mode: dark brown. -->
+<body class="bg-amber-50 text-stone-900 dark:bg-stone-900 dark:text-stone-100">
+
+  <header class="border-b border-stone-300 dark:border-stone-700">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-5 py-3">
+      <a href="index.html" class="font-display text-xl font-bold text-amber-800 dark:text-amber-300" aria-label="Lynn Mulwa, home">LNM</a>
+      <ul class="flex flex-wrap gap-4">
+        <li><a href="index.html" class="hover:underline" aria-current="page">Home</a></li>
+        <li><a href="about.html" class="hover:underline">About</a></li>
+        <li><a href="mywork.html" class="hover:underline">My work</a></li>
+        <li><a href="resume.html" class="hover:underline">Resume</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-5 py-12">
+    <section class="grid items-center gap-10 md:grid-cols-2">
+      <div>
+        <h1 class="font-display text-5xl font-bold leading-tight">Hi there! I'm Lynn.</h1>
+        <p class="mt-4 font-fancy text-4xl text-amber-800 dark:text-amber-300">Your favourite new visionary.</p>
+        <p class="mt-6 text-lg text-stone-700 dark:text-stone-300">
+          I'm a fourth-year User Experience Design student at Wilfrid Laurier University with a
+          Business Technology Management minor. I design clear, easy-to-use experiences and I
+          bring real experience in finance, vendors and events.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="mywork.html" class="rounded-lg bg-stone-800 px-6 py-3 font-bold text-stone-100 dark:bg-amber-300 dark:text-stone-900">See my work</a>
+          <a href="resume.html" class="rounded-lg border-2 border-amber-800 px-6 py-3 font-bold text-amber-800 dark:border-amber-300 dark:text-amber-300">View resume</a>
+        </div>
+      </div>
+      <img src="images/lynn.jpg" width="1291" height="1600" alt="Silhouette of Lynn standing by a harbour at sunset"
+           class="arch mx-auto w-full max-w-sm shadow-lg">
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-300 py-6 text-center text-stone-600 dark:border-stone-700 dark:text-stone-400">
+    &copy; 2026 Lynn Mulwa &middot;
+    <a href="https://www.linkedin.com/in/lynn-mulwa-0499a9276/" class="underline">LinkedIn</a> &middot;
+    <a href="mailto:mulw3877@mylaurier.ca" class="underline">Email</a>
+  </footer>
+</body>
+</html>

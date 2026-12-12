@@ -1,0 +1,23 @@
+/* My own small stylesheet. Tailwind handles layout and colours in the HTML. */
+
+/* Fonts (loaded from Google Fonts in each page's <head>) */
+body { font-family: "Inria Serif", serif; }
+.font-display { font-family: "Inknut Antiqua", serif; }
+.font-fancy { font-family: "Italiana", serif; }
+
+/* Arch-shaped photo (top is a half circle), like my original About page */
+.arch { border-radius: 999px 999px 1rem 1rem; object-fit: cover; }
+
+/* Oval photo */
+.oval { border-radius: 999px; object-fit: cover; }
+
+/* Visible outline when using the keyboard (accessibility) */
+a:focus-visible { outline: 3px solid #b45309; outline-offset: 3px; }
+
+/* Current page in the nav */
+nav a[aria-current="page"] { font-weight: bold; text-decoration: underline; text-underline-offset: 6px; }
+
+/* Dark mode: brighter focus outline */
+@media (prefers-color-scheme: dark) {
+  a:focus-visible { outline-color: #fcd34d; }
+}

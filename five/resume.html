@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Lynn Mulwa</title>
+  <meta name="description" content="Portfolio of Lynn Mulwa, a UX Design student at Wilfrid Laurier University.">
+
+  <!-- Fonts from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Inria+Serif:wght@400;700&family=Italiana&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (from a CDN, nothing to install). Classes starting with "dark:" apply when the visitor's browser is in dark mode. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- My own styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Light mode: cream background. Dark mode: dark brown. -->
+<body class="bg-amber-50 text-stone-900 dark:bg-stone-900 dark:text-stone-100">
+
+  <header class="border-b border-stone-300 dark:border-stone-700">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-5 py-3">
+      <a href="index.html" class="font-display text-xl font-bold text-amber-800 dark:text-amber-300" aria-label="Lynn Mulwa, home">LNM</a>
+      <ul class="flex flex-wrap gap-4">
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="about.html" class="hover:underline">About</a></li>
+        <li><a href="mywork.html" class="hover:underline">My work</a></li>
+        <li><a href="resume.html" class="hover:underline" aria-current="page">Resume</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-5 py-12">
+    <h1 class="font-fancy text-5xl text-amber-800 dark:text-amber-300">Resume</h1>
+    <div class="mt-8 grid gap-10 md:grid-cols-2">
+      <div class="space-y-6">
+        <h2 class="font-display text-2xl font-bold">Experience</h2>
+        <div>
+          <h3 class="font-display text-xl font-bold">Operations Assistant</h3>
+          <p class="text-amber-800 dark:text-amber-300">Kandia FPS &middot; 2023 and 2025</p>
+          <p class="mt-1 text-stone-700 dark:text-stone-300">Supported finance with reporting and data reconciliation, processed invoices and organised files and databases.</p>
+        </div>
+        <div>
+          <h3 class="font-display text-xl font-bold">Student Union Volunteer</h3>
+          <p class="text-amber-800 dark:text-amber-300">Laurier Students' Union &middot; 2024&ndash;2025</p>
+          <p class="mt-1 text-stone-700 dark:text-stone-300">Helped plan student events, tracked booth inventory and led campus tours for groups of 10 or more.</p>
+        </div>
+        <div>
+          <h3 class="font-display text-xl font-bold">Volunteer Sales Associate</h3>
+          <p class="text-amber-800 dark:text-amber-300">WeCare Fund, Bangkok &middot; 2022</p>
+          <p class="mt-1 text-stone-700 dark:text-stone-300">Helped run charity events and explained the mission to attendees.</p>
+        </div>
+        <h2 class="pt-4 font-display text-2xl font-bold">Education</h2>
+        <p class="text-stone-700 dark:text-stone-300">User Experience Design major, Business Technology Management minor. Wilfrid Laurier University, expected June 2028.</p>
+        <h2 class="pt-4 font-display text-2xl font-bold">Skills</h2>
+        <ul class="list-disc space-y-1 pl-5 text-stone-700 dark:text-stone-300">
+          <li>Vendor and inventory management</li>
+          <li>Advanced Microsoft Office and Google Workspace</li>
+          <li>Communication and problem-solving</li>
+          <li>Attention to detail and time management</li>
+        </ul>
+        <a href="images/Lynn-Mulwa-Resume.pdf" class="mt-4 inline-block rounded-lg bg-stone-800 px-6 py-3 font-bold text-stone-100 dark:bg-amber-300 dark:text-stone-900" download>Download PDF</a>
+      </div>
+      <a href="images/Lynn-Mulwa-Resume.pdf" class="block self-start rounded-xl border-2 border-stone-300 bg-white shadow-lg dark:border-stone-600">
+        <img src="images/resume.png" width="1340" height="1734" alt="Preview of Lynn Mulwa's one-page resume. Select to open the PDF." class="w-full rounded-lg">
+      </a>
+    </div>
+  </main>
+
+  <footer class="border-t border-stone-300 py-6 text-center text-stone-600 dark:border-stone-700 dark:text-stone-400">
+    &copy; 2026 Lynn Mulwa &middot;
+    <a href="https://www.linkedin.com/in/lynn-mulwa-0499a9276/" class="underline">LinkedIn</a> &middot;
+    <a href="mailto:mulw3877@mylaurier.ca" class="underline">Email</a>
+  </footer>
+</body>
+</html>

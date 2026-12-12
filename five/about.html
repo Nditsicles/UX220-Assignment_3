@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Lynn Mulwa</title>
+  <meta name="description" content="Portfolio of Lynn Mulwa, a UX Design student at Wilfrid Laurier University.">
+
+  <!-- Fonts from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Inria+Serif:wght@400;700&family=Italiana&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (from a CDN, nothing to install). Classes starting with "dark:" apply when the visitor's browser is in dark mode. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- My own styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Light mode: cream background. Dark mode: dark brown. -->
+<body class="bg-amber-50 text-stone-900 dark:bg-stone-900 dark:text-stone-100">
+
+  <header class="border-b border-stone-300 dark:border-stone-700">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-5 py-3">
+      <a href="index.html" class="font-display text-xl font-bold text-amber-800 dark:text-amber-300" aria-label="Lynn Mulwa, home">LNM</a>
+      <ul class="flex flex-wrap gap-4">
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="about.html" class="hover:underline" aria-current="page">About</a></li>
+        <li><a href="mywork.html" class="hover:underline">My work</a></li>
+        <li><a href="resume.html" class="hover:underline">Resume</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-5 py-12">
+    <h1 class="font-fancy text-5xl text-amber-800 dark:text-amber-300">All about me</h1>
+    <div class="mt-8 grid items-center gap-10 md:grid-cols-2">
+      <div class="flex justify-center gap-4">
+        <img src="images/about-left.jpg" width="750" height="1000" alt="Lynn wearing cat-eye sunglasses in warm orange light"
+             class="oval h-72 w-40 shadow-lg">
+        <img src="images/about-right.jpg" width="750" height="1000" alt="Lynn in front of a colourful illustration"
+             class="oval mt-10 h-72 w-40 shadow-lg">
+      </div>
+      <div>
+        <p class="font-fancy text-4xl text-amber-800 dark:text-amber-300">Innovative &middot; Bold &middot; Impactful</p>
+        <p class="mt-4 text-lg text-stone-700 dark:text-stone-300">
+          Qualities I use to describe myself? Yes. Qualities I use to describe my work? Definitely!
+        </p>
+        <p class="mt-4 text-lg text-stone-700 dark:text-stone-300">
+          I thrive on pushing ideas past the ordinary, turning sparks of creativity into experiences
+          that linger. As a UX student with a Business Technology Management minor, I blend design
+          intuition with strategic thinking, crafting solutions that are as thoughtful as they are bold.
+          Whether I'm shaping user-centred journeys, collaborating across teams, or navigating
+          challenges with a fresh lens, I aim to create work that doesn't just impress, it makes a real impact.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-stone-300 py-6 text-center text-stone-600 dark:border-stone-700 dark:text-stone-400">
+    &copy; 2026 Lynn Mulwa &middot;
+    <a href="https://www.linkedin.com/in/lynn-mulwa-0499a9276/" class="underline">LinkedIn</a> &middot;
+    <a href="mailto:mulw3877@mylaurier.ca" class="underline">Email</a>
+  </footer>
+</body>
+</html>

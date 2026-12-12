@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My work | Lynn Mulwa</title>
+  <meta name="description" content="Portfolio of Lynn Mulwa, a UX Design student at Wilfrid Laurier University.">
+
+  <!-- Fonts from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&family=Inria+Serif:wght@400;700&family=Italiana&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (from a CDN, nothing to install). Classes starting with "dark:" apply when the visitor's browser is in dark mode. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- My own styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Light mode: cream background. Dark mode: dark brown. -->
+<body class="bg-amber-50 text-stone-900 dark:bg-stone-900 dark:text-stone-100">
+
+  <header class="border-b border-stone-300 dark:border-stone-700">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-5 py-3">
+      <a href="index.html" class="font-display text-xl font-bold text-amber-800 dark:text-amber-300" aria-label="Lynn Mulwa, home">LNM</a>
+      <ul class="flex flex-wrap gap-4">
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="about.html" class="hover:underline">About</a></li>
+        <li><a href="mywork.html" class="hover:underline" aria-current="page">My work</a></li>
+        <li><a href="resume.html" class="hover:underline">Resume</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-5 py-12">
+    <h1 class="font-fancy text-5xl text-amber-800 dark:text-amber-300">My work</h1>
+    <p class="mt-4 text-lg text-stone-700 dark:text-stone-300">Three projects from my UX Design courses.</p>
+    <div class="mt-8 grid gap-6 md:grid-cols-3">
+      <article class="rounded-xl bg-white p-5 shadow dark:bg-stone-800">
+        <img src="images/project1.png" alt="UXJourney app welcome screen with Login and Sign up buttons" class="h-64 w-full rounded-lg bg-purple-200 object-contain p-3">
+        <h2 class="mt-4 font-display text-xl font-bold">UX Journey App</h2>
+        <p class="mt-2 text-stone-700 dark:text-stone-300">A learning app that teaches UX design basics through service and journey mapping, with hands-on modules that move from theory to practice.</p>
+      </article>
+      <article class="rounded-xl bg-white p-5 shadow dark:bg-stone-800">
+        <img src="images/project2.png" alt="Pro Foods app login screen on a phone" class="h-64 w-full rounded-lg bg-green-100 object-contain p-3">
+        <h2 class="mt-4 font-display text-xl font-bold">Pro Foods App</h2>
+        <p class="mt-2 text-stone-700 dark:text-stone-300">A mobile app that helps students find cheap, easy meals with personalised recipes, student discounts and smart ingredient lists.</p>
+      </article>
+      <article class="rounded-xl bg-white p-5 shadow dark:bg-stone-800">
+        <img src="images/project3.png" alt="Redesigned SOAR account page with a client profile and a table of service requests" class="h-64 w-full rounded-lg border border-stone-300 bg-white object-contain">
+        <h2 class="mt-4 font-display text-xl font-bold">SOAR Account System</h2>
+        <p class="mt-2 text-stone-700 dark:text-stone-300">A website and account system redesign for a local non-profit, with simple client portals and better admin tools.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="border-t border-stone-300 py-6 text-center text-stone-600 dark:border-stone-700 dark:text-stone-400">
+    &copy; 2026 Lynn Mulwa &middot;
+    <a href="https://www.linkedin.com/in/lynn-mulwa-0499a9276/" class="underline">LinkedIn</a> &middot;
+    <a href="mailto:mulw3877@mylaurier.ca" class="underline">Email</a>
+  </footer>
+</body>
+</html>
